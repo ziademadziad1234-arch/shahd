@@ -1,0 +1,6 @@
+{
+  "name": "Shahd's 19th Birthday",
+  "description": "A premium interactive birthday website celebrating Shahd's 19th birthday with countdown, memories, interactive gift, and celebration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
